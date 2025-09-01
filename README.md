@@ -27,5 +27,5 @@ O projeto aplica **princípios de Programação Orientada a Objetos (POO)** para
 Este projeto foi desenvolvido em grupo no semestre **2025.1**:
 
 - [Gabriel Rolim](https://github.com/Gabrielrolimm)
-- [Fulano de Tal](https://github.com/shinmonzip)
-- [Ciclano da Silva](https://github.com/PedroNatG)
+- [Natan Shinmon](https://github.com/shinmonzip)
+- [Pedro Natan](https://github.com/PedroNatG)
